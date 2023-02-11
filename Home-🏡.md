@@ -8,7 +8,7 @@
 * [Integreren ♾](#Integreren)
 * [Testen 🩺](#Testen)
 *** 
-## Opdracht criteria ✅
+### Opdracht criteria ✅
 
 _Voor deze leertaak gelden de gedragscriteria:_
 
