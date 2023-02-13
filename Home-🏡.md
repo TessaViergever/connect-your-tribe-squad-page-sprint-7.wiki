@@ -30,44 +30,42 @@ _...Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Node is, wat Express is e
 *** 
 ### Analyseren 🔍
 
-_Aanpak analysefase_<br>
-_1. Lees de instructies van deze leertaak zorgvuldig door.✔_<br>
-_2. Onderzoek wat je allemaal kan doen met de [WHOIS API](https://whois.fdnd.nl/).✔_<br>
-_3. Bespreek met jouw team wat je aan werk verwacht, hoe jullie gaan samenwerken en plan de belangrijke momenten in. (je kan hiervoor een Github Projectboard gebruiken)_
-
-
-- 
-- 
-<br>
-<img width="" alt="" src="">
+- 13-02-23: instructies leertaak doorgelezen + klassikaal besproken. Daarna rondgekeken op de whois pagina van FDND.
 
 ### Ontwerpen ✏️
 
-Aanpak ontwerpfase
+- 13-02-23: met mijn team ideegeneratie gedaan: verschillende ideeën voor een squad page bedacht.
 
-_Ideegeneratie: Eerst bedenk je met je team verschillende ideeën voor een squad page.✔_<br>
-_Maak een breakdown van de schets, bedenk welke data je uit de WHOIS API kan gebruiken voor je ontwerp._<br>
-_Werk je schets netjes uit in Figma, Illustrator of ga meteen los in de browser._
-<br>
+<img width="400" alt="deel 1 overzicht met post-its vol ideeën" src="https://user-images.githubusercontent.com/112861180/218492273-ca16356f-259b-4165-a282-a3d42685ecaf.jpeg"> <img width="400" alt="overzicht van verschillende post-its met daarop ideeën geschreven" src="https://user-images.githubusercontent.com/112861180/218491972-d9aa5a8f-0fed-4a22-98b8-c3edc2f2cde6.jpeg">
 
-- 13-02-23: op post it's verschillende ideeën gegenereerd met mijn team.
+
 - 13-02-23: 6 ideeën uitgekozen en daar schetsen bij gemaakt.
-- 13-02-23: 1 idee uitgekozen en deze verder uitgewerkt met wireflow + breakdownschets
-- 13-02-23: gestart met schets uitwerken in Figma
-- 13-02-23: als ik alle info uit de WHOIS API wil halen, zal er eerst een berg aan data toegevoegd moeten worden. Dit lijkt me totaal onpraktisch. Heb in overleg met docent besloten om fake data te gebruiken (of random landen met voorletter aan naam voorletter koppelen of bijv. alles op NL zetten + de reis kan beginnen oid. En dan alleen uit de API de namen halen.
-
-Idee schetsen:
-<img width="" alt="" src=""> 
-
+<img width="600" alt="8 verschillende schetsen op basis van de post-it ideeën" src="https://user-images.githubusercontent.com/112861180/218493279-e2684b3d-9215-4e30-ad5d-48b6bc45a4ca.jpeg">
 <br>
-<img width="" alt="" src="">
+1. op naam gesorteerd alfabetisch met de mogelijkheid om te filteren op voornaam of achternaam.<br>
+2. op gesproken talen gesorteerd. klik op de taal om te zien wie de taal spreken. De mogelijkheid om te filteren op moedertaal of op taallevel.<br>
+3. gesorteerd op introvert/extravert/ambivert: klik op het schuifje om zichtbaar te maken wie zichzelf als intro/extra/ambivert ziet.<br>
+4. gesorteerd op drankjes voorkeur: klik op de theepot en er verschijnen theekopjes met de namen (of evt. afbeeldingen van studenten die thee drinken)<br>
+5. gesorteerd op welke apparaten iemand bezit: selecteer bijv. laptop + besturingssysteem Windows en je ziet de laptop + naam v/d persoon.<br>
+6. gesorteerd op welke landen iemand heeft bezocht: wereldkaart overzicht met pins op de bezochte landen. Hover geeft aantal mensen dat dit land bezocht heeft weer. Klik geeft namen + jaartal van bezoeken weer. Mogelijkheid om op de naam te klikken voor de persoonlijke wereldkaart van die persoon.<br>
+7. gesorteerd op kleur van kleding: foto overzicht waarin de studenten gesorteerd zijn op kleur van hun kleding.<br>
+8. gesorteerd op hobby's: verschillende categorieën zoals sportief/creatief.
+<br>
+<br>
+
+- 13-02-23: 1 idee uitgekozen en deze verder uitgewerkt met wireflow (breakdownschets nog niet)
+- 13-02-23: gestart met schets uitwerken in Figma
+- 13-02-23: als ik alle info uit de WHOIS API wil halen, zal er eerst een berg aan data toegevoegd moeten worden. Dit lijkt me totaal onpraktisch. Heb in overleg met docent besloten om fake data te gebruiken (of random landen met voorletter aan naam voorletter koppelen of bijv. alles op NL zetten + de reis kan beginnen o.i.d. En dan alleen uit de API de namen halen.
+
+Uitgewerkte schets van idee (nummer 6)
+<br>
+<img width="600" alt="uitgewerkte wireflow schets van sorteren op basis van welke landen iemand bezocht heeft" src="https://user-images.githubusercontent.com/112861180/218497259-39a3f9e8-951e-452b-a1b1-a36e19cb52cb.jpeg"> 
 
 ### Bouwen 🔨
 
 Aanpak bouwfase
 
-_Fork deze leertaak en clone deze op jouw computer.✔_<br>
-_Open deze leertaak in jouw editor (bijv. Visual Studio Code).✔_<br>
+- 13-02-23: leertaak geforked + gecloned. Leertaak geopend in VSC. 
 _Open de terminalen voer het commando npm install. Je gebruikt NPM om een express inclusief alle afhankelijkheden te installeren._<br>
 _Kopieer de files van je visitekaartje opdracht naar deze leertaak om met Node en JSON aan de slag te kunnen. (index.js, /views en /public_
 
