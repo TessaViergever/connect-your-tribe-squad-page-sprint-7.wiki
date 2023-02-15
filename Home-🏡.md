@@ -76,21 +76,9 @@ _Kopieer de files van je visitekaartje opdracht naar deze leertaak om met Node e
 
 ### Integreren ♾
 
-_Aanpak integreerfase_
+- 15-02-23: project commit + push naar GitHub gedaan. Bij Cyclic.sh ingelogd, nieuwe app aangemaakt, de juiste repository geselecteerd. De gegenereerde URL in de about van repository gezet.
 
-_Commit en Push jouw project naar GitHub_<br>
-_Login bij [cyclic.sh](https://www.cyclic.sh/)_<br>
-_Klik op Deploy om een nieuwe App aan te maken_<br>
-_Selecteer het tabblad Link Your Own om jouw project te publiceren._<br>
-_Zoek de juiste repository. Cyclic importeert jouw code en voert npm start uit._<br>
-_Er wordt een unieke naam voor jouw project gegenereerd. Op jouw Cyclic pagina zie je alle apps die je hebt aangemaakt_<br>
-_Open je squad page in je browser, check of alles werkt en voeg de url van de App toe aan jouw repository op GitHub._
-
-
-- 
-- 
-<br>
-<img width="" alt="" src="">
+<img width="600" alt="integratiefase: succesvolle Cyclic live url gegenereerd" src="https://user-images.githubusercontent.com/112861180/219012844-7fedf984-4b4b-4863-a430-857d530cb120.png">
 
 
 ### Testen 🩺
