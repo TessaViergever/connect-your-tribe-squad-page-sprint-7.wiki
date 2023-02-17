@@ -66,10 +66,12 @@ Uitgewerkte schets van idee (nummer 6)
 Aanpak bouwfase
 
 - 13-02-23: leertaak geforked + gecloned. Leertaak geopend in VSC. 
-_Open de terminalen voer het commando npm install. Je gebruikt NPM om een express inclusief alle afhankelijkheden te installeren._<br>
-_Kopieer de files van je visitekaartje opdracht naar deze leertaak om met Node en JSON aan de slag te kunnen. (index.js, /views en /public_
+_Open de terminalen voer het commando npm install.✔ Je gebruikt NPM om een express inclusief alle afhankelijkheden te installeren✔._<br>
+_Kopieer de files van je visitekaartje opdracht naar deze leertaak om met Node en JSON aan de slag te kunnen.✔ (index.js, /views en /public_
 
-- 
+- 14-02-23: met Cyd opzetje datamaps
+- 15-02-23: met Suus 
+- 16-02-23: met Kreijn JS
 - 
 <br>
 <img width="" alt="" src="" >
