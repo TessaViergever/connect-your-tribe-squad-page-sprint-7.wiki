@@ -24,8 +24,8 @@ _✔Je hebt een squad page ontworpen en gemaakt met Node en de WHOIS API_<br>
 _✔Je squad page is online gepubliceerd_<br>
 _✔Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je proces bijgehouden in de Wiki_<br>
 _✔Je hebt comments in je Node-code waarmee de code is uitgelegd_<br>
-_...Je hebt comments in de EJS bestanden waarmee een loop of andere Control Flow is uitgelegd_<br>
-_...Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Node is, wat Express is en wat EJS doet_<br>
+_✔Je hebt comments in de EJS bestanden waarmee een loop of andere Control Flow is uitgelegd_<br>
+_✔Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Node is, wat Express is en wat EJS doet_<br>
 
 *** 
 ### Analyseren 🔍
