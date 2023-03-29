@@ -2,7 +2,7 @@
 
 ## Inhoudsopgave
 * [Opdracht criteria ✅](#Opdrachtcriteria)
-* [Analyseren 🔍](#Analyseren)
+* [Analyseren 🔍](https://github.com/TessaViergever/connect-your-tribe-squad-page-sprint-7/wiki/Home-%F0%9F%8F%A1#analyseren-)
 * [Ontwerpen ✏️](#Ontwerpen)
 * [Bouwen 🔨](#Bouwen)
 * [Integreren ♾](#Integreren)
